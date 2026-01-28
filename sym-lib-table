@@ -1,0 +1,10 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "komet_antennas")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_antennas.kicad_sym")(options "")(descr ""))
+  (lib (name "komet_capacitors")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_capacitors.kicad_sym")(options "")(descr ""))
+  (lib (name "komet_diodes_protection")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_diodes_protection.kicad_sym")(options "")(descr ""))
+  (lib (name "komet_microcontrollers")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_microcontrollers.kicad_sym")(options "")(descr ""))
+  (lib (name "komet_modules")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_modules.kicad_sym")(options "")(descr ""))
+  (lib (name "komet_resistors")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_resistors.kicad_sym")(options "")(descr ""))
+  (lib (name "komet_transistors")(type "KiCad")(uri "${KIPRJMOD}/Komet_KiCad_Library/komet_transistors.kicad_sym")(options "")(descr ""))
+)

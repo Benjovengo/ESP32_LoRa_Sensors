@@ -1,0 +1,3 @@
+[submodule "Komet_KiCad_Library"]
+	path = Komet_KiCad_Library
+	url = https://github.com/Benjovengo/Komet_KiCad_Library.git

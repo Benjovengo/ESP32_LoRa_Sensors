@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "81bf6297-799b-408e-ab54-ca576ec5c91a")
+	(paper "A3")
+	(title_block
+		(title "ESP32 and LoRa Sensoring")
+		(date "2026-01-28")
+		(rev "v0.1.0")
+		(company "Komet Irrigation")
+	)
+	(lib_symbols)
+)

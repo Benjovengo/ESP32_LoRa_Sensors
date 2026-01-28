@@ -1,0 +1,16 @@
+.vscode/
+Work/
+
+History/
+_Previews/
+SCH/__Previews/
+Project Logs for *
+Project Logs for Baseboard_Standard/
+Docs/~$*
+ESP32_LoRa_Sensoring-backups/
+*.lck
+ESP32_LoRa_Sensoring/#auto_saved_files#
+ESP32_LoRa_Sensoring/fp-info-cache
+*.bak
+*.lck
+SCH/template*
